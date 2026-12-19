@@ -1,0 +1,24 @@
+{
+  "name": "granttrace",
+  "version": "1.0.0",
+  "description": "GrantTrace - Decentralized Education Grant Audit Trail (Modul 1 & Modul 2)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "server": "node --env-file=server/.env server/index.mjs"
+  },
+  "keywords": [
+    "blockchain",
+    "solana",
+    "beasiswa",
+    "audit-trail"
+  ],
+  "author": "Aulia Rachman",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "express": "^5.3.0",
+    "groq-sdk": "^1.6.0"
+  }
+}

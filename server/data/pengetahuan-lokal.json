@@ -1,0 +1,114 @@
+[
+  {
+    "id": "GT-01",
+    "judul": "Aturan Alokasi & Syarat Pencairan Termin Beasiswa",
+    "jenis": "diamati langsung",
+    "kata_kunci": [
+      "termin",
+      "pencairan",
+      "syarat",
+      "alokasi",
+      "program",
+      "nominal",
+      "kuota",
+      "ipk",
+      "semester"
+    ],
+    "isi": "Penyaluran beasiswa GrantTrace dibagi menjadi 1 sampai 3 termin per program. Sebelum merilis termin berikutnya, Admin Keuangan Kampus wajib memverifikasi status keaktifan akademik dan kelengkapan SK mahasiswa pada sistem internal (off-chain).",
+    "sumber": "Bagian Kemahasiswaan & Keuangan Kampus (CONTOH DUMMY)"
+  },
+  {
+    "id": "GT-02",
+    "judul": "Mekanisme Dual-Acknowledgment Penerimaan Dana",
+    "jenis": "aturan komunitas",
+    "kata_kunci": [
+      "acknowledgment",
+      "konfirmasi",
+      "tanda terima",
+      "terima",
+      "phantom",
+      "tanda tangan",
+      "mahasiswa",
+      "cair",
+      "transfer"
+    ],
+    "isi": "Status penyaluran beasiswa baru dinyatakan selesai (Acknowledged) setelah melewati dua lapis pembuktian: pertama, Admin Kampus menerbitkan memo RELEASE_TERMIN beserta nomor referensi bank; kedua, Mahasiswa penerima menandatangani tanda terima digital via wallet Web3 Phantom atau konfirmasi portal.",
+    "sumber": "SOP Audit Trail GrantTrace v1.0 (CONTOH DUMMY)"
+  },
+  {
+    "id": "GT-03",
+    "judul": "Kepatuhan Privasi Zero PII On-Chain (UU PDP)",
+    "jenis": "aturan regulasi",
+    "kata_kunci": [
+      "privasi",
+      "pii",
+      "nik",
+      "rekening",
+      "data pribadi",
+      "rahasia",
+      "bocor",
+      "uu pdp",
+      "sensor",
+      "masked"
+    ],
+    "isi": "Data pribadi sensitif mahasiswa seperti NIK, nomor rekening bank lengkap, dan transkrip nilai dilarang keras disimpan di blockchain Solana maupun dikirim ke layanan AI eksternal. Di on-chain hanya dicatat kode program, nominal agregat atau termin, dan hash SHA-256.",
+    "sumber": "Tim Keamanan Data & Kepatuhan UU PDP No. 27/2022 (CONTOH DUMMY)"
+  },
+  {
+    "id": "GT-04",
+    "judul": "Verifikasi Dokumen Batch & Integritas Hash SHA-256",
+    "jenis": "dokumen atau uji lab",
+    "kata_kunci": [
+      "hash",
+      "sha256",
+      "sha-256",
+      "batch",
+      "dokumen",
+      "file",
+      "merkle",
+      "berubah",
+      "edit",
+      "manipulasi",
+      "keaslian"
+    ],
+    "isi": "Setiap daftar penerima atau dokumen SK program dihitung sidik jari kriptografinya menggunakan SHA-256 (64 karakter heksadesimal) di browser sebelum dicatat ke blockchain. Perubahan satu karakter saja pada dokumen akan mengubah seluruh hash sehingga status verifikasinya tidak cocok.",
+    "sumber": "Dokumentasi Teknis Kriptografi GrantTrace (CONTOH DUMMY)"
+  },
+  {
+    "id": "GT-05",
+    "judul": "Otoritas Wallet Pencatat Resmi Kampus",
+    "jenis": "dokumen atau otoritas",
+    "kata_kunci": [
+      "wallet",
+      "pencatat",
+      "resmi",
+      "authority",
+      "admin",
+      "otoritas",
+      "signer",
+      "alamat",
+      "solana"
+    ],
+    "isi": "Hanya transaksi yang ditandatangani oleh alamat wallet terdaftar pada daftar PENCATAT_RESMI (Admin Keuangan Kampus) yang diakui sebagai rilis program resmi. Jika sebuah hash tercatat di Devnet tetapi berasal dari wallet di luar daftar resmi, dokumen tersebut wajib dikonfirmasi ke Bagian Keuangan Kampus.",
+    "sumber": "Inspektorat Internal & Keuangan Kampus (CONTOH DUMMY)"
+  },
+  {
+    "id": "GT-06",
+    "judul": "Aturan Keputusan & Penanganan Anomali Audit",
+    "jenis": "aturan komunitas",
+    "kata_kunci": [
+      "palsu",
+      "asli",
+      "fiktif",
+      "korupsi",
+      "vonis",
+      "keputusan",
+      "sengketa",
+      "anomali",
+      "audit",
+      "laporan"
+    ],
+    "isi": "Tercatat di blockchain hanya membuktikan dokumen tidak berubah sejak waktu pencatatan, bukan jaminan mutlak bebas manipulasi sebelum diunggah. Jika ditemukan ketidaksesuaian hash atau pencatat tidak resmi, AI dan sistem hanya memberi tanda perlu dicek ulang; keputusan akhir tetap berada di forum audit Bagian Keuangan dan Inspektorat Kampus.",
+    "sumber": "Kesepakatan Komite Audit Beasiswa Kampus (CONTOH DUMMY)"
+  }
+]

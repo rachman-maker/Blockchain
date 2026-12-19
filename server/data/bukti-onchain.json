@@ -1,0 +1,89 @@
+[
+  {
+    "hashHex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "programId": "BEA-2025-001",
+    "judul": "Beasiswa Prestasi Akademik Unggulan 2025",
+    "pencatat": "9xKz6jW4vYq9Nm8Bv6Fk5tV2xXy3qZn7Mp2Lm4Qq14Qm",
+    "waktu": "2025-03-20 14:32:10 UTC",
+    "txSig": "5UxN8jK4wVq9Nm8Bv6Fk5tV2xXy3qZn7Mp2Lm4Qq14Qm9LwK7jF2aZ8rN1mB3vC5x",
+    "slot": 312854821,
+    "isRealDevnetTx": false,
+    "catatan": "Tersinkron realtime dari GrantTrace (Phantom Wallet)"
+  },
+  {
+    "hashHex": "7d1a54127b222502f5b79b5fb0803061152a44f92b37e23c65dd0f32957ff417",
+    "programId": "BEA-2025-002",
+    "judul": "Beasiswa Afirmasi KIP-Kuliah Perintis 2025",
+    "pencatat": "9xKz6jW4vYq9Nm8Bv6Fk5tV2xXy3qZn7Mp2Lm4Qq14Qm",
+    "waktu": "2025-02-01 10:00:12 UTC",
+    "txSig": "8jF2aZ8rN1mB3vC5x5UxN8jK4wVq9Nm8Bv6Fk5tV2xXy3qZn7Mp2Lm4Qq14Qm9Lw",
+    "slot": 312720455,
+    "isRealDevnetTx": false,
+    "catatan": "Tersinkron realtime dari GrantTrace (Phantom Wallet)"
+  },
+  {
+    "hashHex": "9f83c60517b4d07f5b392c7335b7f9d6f302061fce0df848e0116407b4632451",
+    "programId": "BEA-2025-003",
+    "judul": "Hibah Riset Skripsi & Inovasi Web3",
+    "pencatat": "9xKz6jW4vYq9Nm8Bv6Fk5tV2xXy3qZn7Mp2Lm4Qq14Qm",
+    "waktu": "2025-02-18 11:20:18 UTC",
+    "txSig": "2bWv8Nc3Mq6Xz91Wk4jVw7bN3xP8zKy6Tm9Lq2Rt5vYw1aBv8Nc3Mq6Xz91Wk4jV",
+    "slot": 312798120,
+    "isRealDevnetTx": false,
+    "catatan": "Tersinkron realtime dari GrantTrace (Phantom Wallet)"
+  },
+  {
+    "hashHex": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+    "programId": "BEA-2024-010",
+    "judul": "Beasiswa Alumni Peduli Almamater 2024",
+    "pencatat": "4jVw7bN3xP8zKy6Tm9Lq2Rt5vYw1aBv8Nc3Mq6Xz91Wk",
+    "waktu": "2024-08-10",
+    "txSig": "",
+    "slot": 0,
+    "isRealDevnetTx": false,
+    "catatan": "Tersinkron realtime dari GrantTrace (Phantom Wallet)"
+  },
+  {
+    "hashHex": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9",
+    "programId": "UJI-NON-RESMI",
+    "judul": "Contoh Uji Wallet Non-Resmi (hello world)",
+    "pencatat": "UnauTh0r1zEdWa11etDemo99999999999999999999999",
+    "waktu": "10/11/2026, 09.00.00 WIB",
+    "txSig": "5UxN8jK4wVq9Nm8Bv6Fk5tV2xXy3qZn7Mp2Lm4Qq14Qm9LwK7jF2aZ8rN1mB3vC5x",
+    "slot": 312854821,
+    "catatan": "Contoh uji dokumen tercatat oleh wallet di luar daftar PENCATAT_RESMI"
+  },
+  {
+    "hashHex": "3a9f0e8a7c2b5d4e1f8a9c0b2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e",
+    "programId": "BEA-2024-011",
+    "judul": "Bantuan Prestasi Atlet & Seni Kreatif",
+    "pencatat": "4jVw7bN3xP8zKy6Tm9Lq2Rt5vYw1aBv8Nc3Mq6Xz91Wk",
+    "waktu": "2024-09-01",
+    "txSig": "",
+    "slot": 0,
+    "isRealDevnetTx": false,
+    "catatan": "Tersinkron realtime dari GrantTrace (Phantom Wallet)"
+  },
+  {
+    "hashHex": "901507dc79f4680ce6cfc10d6954255f07a7bcef719cf7923d16aac2df976843",
+    "programId": "BEA-2025-004",
+    "judul": "Beasiswa TI",
+    "pencatat": "EUx2Je3SpjNXix4dnrL1g7fnyiMhMn7ohkNct9ebsHX4",
+    "waktu": "2026-12-08 12:49:44 UTC",
+    "txSig": "4S7wdVAMz9qDs4WqmmiDTZkXyizjtPXNcWdWGmTc2iBNs33asYsPhM1VN32oU3nwc5aWZ612Lx5isn3Z9NCV9ZLM",
+    "slot": 530827837,
+    "isRealDevnetTx": true,
+    "catatan": "Tersinkron realtime dari GrantTrace (Solana Devnet SPL Memo (Phantom))"
+  },
+  {
+    "hashHex": "e96753665ef7a5b145cd0e85e5613f4280f46d2b52dd1abebbc2bc39e3038c12",
+    "programId": "BEA-2025-005",
+    "judul": "Beasiswa TI",
+    "pencatat": "EUx2Je3SpjNXix4dnrL1g7fnyiMhMn7ohkNct9ebsHX4",
+    "waktu": "2026-12-08 14:29:20 UTC",
+    "txSig": "27ax4VaproENmWyEuCsHU124pBrZyc3nTnyiBM5XNb5zkeWxvHpaunfoCCqeFQEWzfhhYBNdiprAhJn4KhuPbyXf",
+    "slot": 530852793,
+    "isRealDevnetTx": true,
+    "catatan": "Tersinkron realtime dari GrantTrace (Solana Devnet SPL Memo (Phantom))"
+  }
+]
